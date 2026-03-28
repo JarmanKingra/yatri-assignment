@@ -1,0 +1,37 @@
+.container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 2fr 1fr;
+  gap: 10px;
+  padding: 5px;
+}
+
+.col {
+  background: #e6f2e6;
+  overflow: hidden;
+}
+
+/* header */
+.header {
+  background: #2e7d32;
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+}
+
+/* cells */
+.col div {
+  padding: 10px;
+  border-bottom: 1px solid #cbd5cb;
+}
+
+.col div:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 830px){
+  .container{
+    display: flex;
+    flex-direction: column;
+  }
+}

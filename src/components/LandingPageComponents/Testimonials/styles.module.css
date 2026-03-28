@@ -1,0 +1,56 @@
+.container {
+  background: #216900;
+  padding: 50px 40px;
+}
+
+.container h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+/* stars */
+.stars {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+/* text */
+.card p {
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.card h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.card span {
+  font-size: 12px;
+  color: #777;
+}
+
+@media (max-width: 830px){
+  .grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+}

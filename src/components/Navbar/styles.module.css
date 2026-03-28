@@ -1,0 +1,87 @@
+.navbar {
+  width: 100%;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding-inline: 15px;
+}
+
+.logo {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.logoImg {
+  width: 200px !important;
+  height: 55px !important;
+  object-fit: contain;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.mobNumber{
+  width: 100%;
+}
+
+.mobNumber img{
+  height: 60px;
+  width: 300px;
+}
+
+.badge {
+  background: #2e7d32;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.phone {
+  background: #2e7d32;
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.right {
+  display: flex;
+  gap: 20px;
+}
+
+.download {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.user {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 14px;
+  height: 100%;
+}
+
+@media (max-width: 700px){
+  .mobNumber{
+  display: none;
+}
+}
+
+@media (max-width: 440px){
+  .download{
+  display: none;
+}
+}

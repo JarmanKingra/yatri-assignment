@@ -1,0 +1,63 @@
+.wrapper {
+  width: 100%;
+  position: relative;
+  margin-top: -80px; /* THIS creates the overlap */
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 90%;
+  max-width: 1200px;
+  background: #e6e6e6;
+  border-radius: 25px;
+  padding: 25px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* text blocks */
+.block {
+  flex: 1;
+}
+
+.block h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.block p {
+  color: #555;
+}
+
+.blockCenter {
+  text-align: center;
+}
+
+.download {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.storeBtns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* divider lines */
+.divider {
+  width: 1px;
+  height: 60px;
+  background: #999;
+}
+
+@media (max-width: 830px) {
+  .wrapper {
+   display: none;
+  }
+}

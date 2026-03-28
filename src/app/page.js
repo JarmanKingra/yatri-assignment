@@ -1,66 +1,37 @@
-import Image from "next/image";
+
 import styles from "./page.module.css";
+import HeaderPage from "@/components/LandingPageComponents/headerPage/page";
+import FeaturesBar from "@/components/LandingPageComponents/FeaturesBar/featurebar";
+import IntroSection from "@/components/LandingPageComponents/IntroSection/IntroSection";
+import WhyYatri from "@/components/LandingPageComponents/WhyYatriComp/WhyYatri";
+import CarTypesTable from "@/components/LandingPageComponents/CarTypeTable/CarTypesTable";
+import WhyChoose from "@/components/LandingPageComponents/WhyChoose/WhyChoose";
+import CarRentalInfo from "@/components/LandingPageComponents/CarRentalInfo/CarRentalInfo";
+import WhyOneWay from "@/components/LandingPageComponents/WhyOneWay/whyOneWay";
+import ExploringSection from "@/components/LandingPageComponents/ExploringSection/exploringSection";
+import TravelHighlights from "@/components/LandingPageComponents/TravelHighLights/travelHighLights";
+import WhyChooseYatri from "@/components/LandingPageComponents/WhyChooseYatri/whyChooseYatri";
+import Testimonials from "@/components/LandingPageComponents/Testimonials/testimonials";
+import AppDownloadBanner from "@/components/LandingPageComponents/AppDownloadBanner/appDownloadBanner";
+import InfoBanner from "@/components/LandingPageComponents/InfoBanner/infoBanner";
 
 export default function Home() {
   return (
     <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      <HeaderPage/>
+      <InfoBanner/>
+      <FeaturesBar/>
+      <IntroSection/>
+      <WhyYatri/>
+      <CarTypesTable/>
+      <WhyChoose/>
+      <CarRentalInfo/>
+      <WhyOneWay/>
+      <ExploringSection/>
+      <TravelHighlights/>
+      <WhyChooseYatri/>
+      <Testimonials/>
+      <AppDownloadBanner/>
     </div>
   );
 }
